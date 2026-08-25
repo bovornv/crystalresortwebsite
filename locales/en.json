@@ -33,7 +33,9 @@
       "pax": "Max 3 pax",
       "oldPrice": "1,790",
       "newPrice": "1,490",
-      "amenities": "Newly Renovated in 2025 • Living Room/ Bedroom • King-size bed • Free Wi-Fi • Sofa set • Air-conditioner • Hot water • Two Smart Flat screen TVs • Cable TV 80 channels • Refrigerator • Microwave • Bathroom amenity set • Towels & toiletries • Hair dryer • Laundry & cleaning service"
+      "amenities": "Newly Renovated in 2025 • Living Room/ Bedroom • King-size bed • Free Wi-Fi • Sofa set • Air-conditioner • Hot water • Two Smart Flat screen TVs • Cable TV 80 channels • Refrigerator • Microwave • Bathroom amenity set • Towels & toiletries • Hair dryer • Laundry & cleaning service",
+      "alt": "Suite with king-size bed, living area and wooden wardrobe at Crystal Resort Korat, next to The Mall Korat",
+      "altLiving": "Suite living area with sofa, coffee table, TV and kitchenette at Crystal Resort Korat, next to The Mall Korat"
     },
     "deluxeTwin": {
       "name": "Deluxe 2 Beds",
@@ -43,7 +45,8 @@
       "pax": "Max 2 pax",
       "oldPrice": "1,490",
       "newPrice": "1,090",
-      "amenities": "Newly Renovated in 2025 • 2 twin-size beds • Free Wi-Fi • Air-conditioner • Hot water • Flat screen TV • Cable TV 80 channels • Refrigerator • Bathroom amenity set • Towels & toiletries • Laundry & cleaning service"
+      "amenities": "Newly Renovated in 2025 • 2 twin-size beds • Free Wi-Fi • Air-conditioner • Hot water • Flat screen TV • Cable TV 80 channels • Refrigerator • Bathroom amenity set • Towels & toiletries • Laundry & cleaning service",
+      "alt": "Deluxe Twin room with two single beds and mini fridge at Crystal Resort Korat, next to The Mall Korat"
     },
     "deluxeKing": {
       "name": "Deluxe 1 Bed – 6' King",
@@ -53,7 +56,8 @@
       "pax": "Max 2 pax",
       "oldPrice": "1,390",
       "newPrice": "990",
-      "amenities": "Newly Renovated in 2025 • King-size bed • Free Wi-Fi • Air-conditioner • Hot water • Flat screen TV • Cable TV 80 channels • Refrigerator • Bathroom amenity set • Towels & toiletries • Laundry & cleaning service"
+      "amenities": "Newly Renovated in 2025 • King-size bed • Free Wi-Fi • Air-conditioner • Hot water • Flat screen TV • Cable TV 80 channels • Refrigerator • Bathroom amenity set • Towels & toiletries • Laundry & cleaning service",
+      "alt": "Deluxe room with a 6-foot king bed and wardrobe at Crystal Resort Korat, next to The Mall Korat"
     },
     "deluxeQueen": {
       "name": "Deluxe 1 Bed – 5' Queen",
@@ -63,7 +67,8 @@
       "pax": "Max 2 pax",
       "oldPrice": "1,290",
       "newPrice": "890",
-      "amenities": "Newly Renovated in 2025 • Queen-size bed • Free Wi-Fi • Air-conditioner • Hot water • Flat screen TV • Cable TV 80 channels • Refrigerator • Bathroom amenity set • Towels & toiletries • Laundry & cleaning service"
+      "amenities": "Newly Renovated in 2025 • Queen-size bed • Free Wi-Fi • Air-conditioner • Hot water • Flat screen TV • Cable TV 80 channels • Refrigerator • Bathroom amenity set • Towels & toiletries • Laundry & cleaning service",
+      "alt": "Deluxe room with a 5-foot queen bed and bedside table at Crystal Resort Korat, next to The Mall Korat"
     },
     "seeAll": "See all Rooms",
     "seeAllRooms": "See all Rooms",

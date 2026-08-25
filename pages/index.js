@@ -24,7 +24,11 @@ export default function Home() {
       oldPrice: t('suite.oldPrice'),
       newPrice: t('suite.newPrice'),
       desc: t('suite.desc'),
-      image: '/photos/p2.1a.jpg',
+      image: '/photos/room-suite.jpg',
+      alt: t('suite.alt'),
+      // Bed + headboard sit in the left half; nudge left so the near-square
+      // 4-col crop at the lg breakpoint doesn't clip the pillows.
+      imagePosition: '40% 50%',
     },
     {
       name: t('deluxeTwin.name'),
@@ -34,7 +38,8 @@ export default function Home() {
       oldPrice: t('deluxeTwin.oldPrice'),
       newPrice: t('deluxeTwin.newPrice'),
       desc: t('deluxeTwin.desc'),
-      image: '/photos/p2.2.jpg',
+      image: '/photos/room-deluxe-twin.jpg',
+      alt: t('deluxeTwin.alt'),
     },
     {
       name: t('deluxeKing.name'),
@@ -44,7 +49,8 @@ export default function Home() {
       oldPrice: t('deluxeKing.oldPrice'),
       newPrice: t('deluxeKing.newPrice'),
       desc: t('deluxeKing.desc'),
-      image: '/photos/p2.3.jpg',
+      image: '/photos/room-deluxe-king.jpg',
+      alt: t('deluxeKing.alt'),
     },
     {
       name: t('deluxeQueen.name'),
@@ -54,7 +60,10 @@ export default function Home() {
       oldPrice: t('deluxeQueen.oldPrice'),
       newPrice: t('deluxeQueen.newPrice'),
       desc: t('deluxeQueen.desc'),
-      image: '/photos/p2.4.jpg',
+      image: '/photos/room-deluxe-queen.jpg',
+      alt: t('deluxeQueen.alt'),
+      // Bed occupies the right half; bias right so the crop keeps it centred.
+      imagePosition: '60% 50%',
     },
   ]
 

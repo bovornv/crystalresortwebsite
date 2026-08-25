@@ -13,7 +13,7 @@ export default function StructuredData() {
     email: 'enquiry@the-crystalresidence.com',
     image: [
       `${SITE_URL}/photos/p1.1.jpg`,
-      `${SITE_URL}/photos/p2.1a.jpg`,
+      `${SITE_URL}/photos/room-suite.jpg`,
       `${SITE_URL}/photos/garden3.jpg`,
     ],
     address: {

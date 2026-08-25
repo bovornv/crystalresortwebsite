@@ -17,10 +17,11 @@ export default function RoomCard({ room }) {
         <div className="relative w-full h-56 overflow-hidden">
           <Image
             src={room.image}
-            alt={`${room.name} — ห้องพักโคราช คริสตัล รีสอร์ท โคราช`}
+            alt={room.alt || `${room.name} — ห้องพักโคราช คริสตัล รีสอร์ท โคราช`}
             fill
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
             className="object-cover group-hover:scale-105 transition-transform duration-300"
+            style={room.imagePosition ? { objectPosition: room.imagePosition } : undefined}
             loading="lazy"
           />
         </div>

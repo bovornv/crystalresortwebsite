@@ -14,7 +14,7 @@ export default function Rooms() {
       key: 'suite',
       images: [
         { src: '/photos/room-suite.jpg', alt: t('suite.alt'), position: '40% 50%' },
-        { src: '/photos/p2.1b.jpg', alt: t('suite.altLiving') },
+        { src: '/photos/room-suite-2.jpg', alt: t('suite.altLiving') },
       ],
       name: t('suite.name'),
       desc: t('suite.desc'),
